@@ -19,6 +19,7 @@ members = [
     "tools/servtd-collateral-generator",
     "tools/json-signer",
     "tools/migtd-policy-verifier",
+    "tools/auxtd-local-auth-bench",
     "xtask",
     ]
 

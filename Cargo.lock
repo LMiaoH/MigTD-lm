@@ -189,6 +189,18 @@ source = "registry+https://github.com/rust-lang/crates.io-index"
 checksum = "d468802bab17cbc0cc575e9b053f41e72aa36bfa6b7f55e3529ffa43161b97fa"
 
 [[package]]
+name = "auxtd-local-auth-bench"
+version = "0.1.0"
+dependencies = [
+ "anyhow",
+ "clap",
+ "openssl",
+ "serde",
+ "serde_json",
+ "tdx-tdcall-emu",
+]
+
+[[package]]
 name = "az-cvm-vtpm"
 version = "0.8.0"
 source = "git+https://github.com/kinvolk/azure-cvm-tooling#7766b0b85c254abae0544b68733989d257f7b821"
